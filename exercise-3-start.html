@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        
+        
+    }
+
+    .container{
+        flex: 1;
+        display: flex;
+        gap: 1em;
+        background: lightgrey;
+        padding: 1em;
+    }
+
+    .main{
+        flex: 1;
+        background: #3cb371;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        padding: 1em;
+        overflow-y: auto;
+        box-shadow: #2f8d59;
+    }
+
+    .item{
+        background:#2f8d59;
+        height: 100px;
+        flex: 1 1 calc(33% - 2em);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: #226741;
+        
+    }
+
+    .sidebar{
+        width: 200px;
+        background: #ff6347;
+        padding: 1em;
+        box-shadow: #e02200;
+    }
+
+    header, footer{
+        background: #4169e1;
+        height: 100px;
+        padding: 1em;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        box-shadow:  #1d44b8;
+        
+    
+    }
+    .hidden {
+        background-color: transparent;
+    }
+    </style>
+
+<body>
+    <header>header</header>
+    <div class="container">
+  <section class="main">
+    <div class="item">item</div><div class="item">item</div><div class="item">item</div><div class="item">item</div>
+    <div class="item">item</div><div class="item">item</div><div class="item">item</div><div class="item">item</div>
+    <div class="item">item</div><div class="item">item</div><div class="item">item</div><div class="item hidden"></div>
+    
+  </section>
+
+  <aside class="sidebar">sidebar</aside>
+</div>
+<footer>footer</footer>
+</body>
+</html>
